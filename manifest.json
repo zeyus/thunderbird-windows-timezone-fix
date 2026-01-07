@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "name": "Windows Timezone Fix",
+  "version": "1.0",
+  "description": "Adds Windows timezone name support for Exchange calendars",
+  "applications": {
+    "gecko": {
+      "id": "windows-timezone-fix@example.com",
+      "strict_min_version": "128.0"
+    }
+  },
+  "experiment_apis": {
+    "TimezoneFix": {
+      "schema": "schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["TimezoneFix"]],
+        "script": "implementation.js"
+      }
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  }
+}

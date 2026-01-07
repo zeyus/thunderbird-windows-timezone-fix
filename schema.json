@@ -1,0 +1,14 @@
+[
+  {
+    "namespace": "TimezoneFix",
+    "functions": [
+      {
+        "name": "applyPatch",
+        "type": "function",
+        "async": true,
+        "description": "Apply the Windows timezone patch",
+        "parameters": []
+      }
+    ]
+  }
+]
