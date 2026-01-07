@@ -130,22 +130,13 @@ The mapping is based on [Microsoft's official Windows → IANA timezone mappings
 - **Beta/Nightly only:** Experiment APIs may not be available in stable Thunderbird releases
 - **Not officially supported:** This is just a hack YMMV.
 
-## Alternative Solutions
-
-### Long-term Solution: Use CalDAV
-
-If your Exchange server supports CalDAV (most do), consider switching from ICS subscription to CalDAV:
-
-- Right-click "Calendars" → New Calendar → On the Network → CalDAV
-- CalDAV has better timezone handling and is a two-way sync protocol
-
 ### Report the Bug
 
 This issue has been tracked since 2012 in [Mozilla Bug #729685](https://bugzilla.mozilla.org/show_bug.cgi?id=729685). Consider adding your details to help prioritize a proper fix.
 
 ## Contributing
 
-Contributions welcome! Please:
+Contributions welcome
 
 1. Fork the repository
 2. Create a feature branch
@@ -155,23 +146,8 @@ Contributions welcome! Please:
 
 ## License
 
-This project is licensed under the Mozilla Public License 2.0 - see the LICENSE file for details.
+This project is licensed under the MIT licence, see [LICENSE](./LICENSE) for details.
 
-## Acknowledgments
-
-- Windows timezone mappings based on [Unicode CLDR data](https://github.com/unicode-org/cldr)
-- Inspired by the longstanding [Mozilla Bug #729685](https://bugzilla.mozilla.org/show_bug.cgi?id=729685)
-
-## Support
-
-If you encounter issues:
-
-1. Check that `extensions.experiments.enabled` is set to `true`
-2. Look for error messages in Browser Console (Ctrl+Shift+J)
-3. [Open an issue](../../issues) with:
-   - Thunderbird version
-   - Console output
-   - The Windows timezone name causing problems
 
 ## Related Links
 
