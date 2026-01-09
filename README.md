@@ -1,5 +1,7 @@
 # Thunderbird Windows Timezone Fix (Linux)
 
+**Update:** Archiving because the revision was accepted. Of course you can still use this extension if you like but hopefully soon it won't be necessary.
+
 **Update:** [Revision `D278152` submitted to Mozilla Phabricator](https://phabricator.services.mozilla.com/D278152)
 
 A Thunderbird extension that adds support for Windows timezone names (like "Romance Standard Time", "GMT Standard Time", etc.) in Exchange/Office 365 calendar subscriptions / ICS on Linux.
@@ -153,6 +155,7 @@ This project is licensed under the MIT licence, see [LICENSE](./LICENSE) for det
 
 ## Related Links
 
+- [Revision `D278152` \[ACCEPTED\] submitted to Mozilla Phabricator](https://phabricator.services.mozilla.com/D278152)
 - [Mozilla Bug #729685](https://bugzilla.mozilla.org/show_bug.cgi?id=729685) - Original timezone bug report
 - [Thunderbird Experiment APIs](https://webextension-api.thunderbird.net/en/latest/experiments.html)
 - [IANA Timezone Database](https://www.iana.org/time-zones)
